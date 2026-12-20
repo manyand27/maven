@@ -58,6 +58,5 @@ pipeline {
                 to: "manyand1635@gmail.com"
             )
         }
-    }
+     }
   }
-}
